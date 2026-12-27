@@ -11,3 +11,6 @@ Privát tesztkiadás Windows 10 és 11 x64 rendszerhez. A helyi AI a Venus 1.0 �
 A telepítő nincs Windows-kódtanúsítvánnyal aláírva. A titkosított ZIP SHA-256 ellenőrzőösszege `2554535932414a90d7a875cf7eef56e4e6bb81b1cd7279e28fe3c13c1736490f`.
 
 A fényképen takart részek becslések. Az eredmény nyomtatás előtt méret- és hálóellenőrzést igényel. A külső összetevők licencei a csomagban találhatók.
+
+DISCLAMER
+Ez egy teszt verzió! Rengeteg dolog nem müködhet benne, vagy problémát okozhat!
