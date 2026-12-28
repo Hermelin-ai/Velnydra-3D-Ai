@@ -1,15 +1,21 @@
-# Velyndra 3D · 1.0
+# Velyndra 3D Studio 1.0 · Windows 10 és 11 x64
 
-Privát tesztkiadás Windows 10 és 11 x64 rendszerhez. A helyi AI a Venus 1.0 és 1.1 mellett csomagtól függően a Venus 1.2, 1.2 Pro és 1.2 Lab változatokat is támogatja. A képek és modellek a számítógépen maradnak.
+**A korábbi, EXE-telepítős kiadást Defender-riasztás miatt visszavontuk.** A régi példányt ne indítsd el és ne küldd tovább. A jelzett elemet hagyd karanténban. Ha az új kiadásnál riasztást kapsz, állj meg, és jelezd a tulajdonosnak. [Microsoft – Védelmi előzmények](https://support.microsoft.com/en-us/windows/security/windows-security/protection-history-in-the-windows-security-app)
 
-1. Nyisd meg a **Velyndra-3D-1.0-Private.zip** fájlt a tárolóban, és töltsd le a **Download raw file** gombbal.
-2. A Windows Intézőben válaszd **Az összes kibontása** lehetőséget. Ha a zöld Code → Download ZIP gombot használtad, a külső GitHub-csomagban lévő ZIP-et is bontsd ki.
-3. Indítsd el a **Velyndra-Telepito.exe** fájlt. Írd be a külön megkapott 32 karakteres kicsomagolási kódot. A telepítő új mappába dolgozik, a régi projekteket nem írja felül. Az első indításkor több GB letöltésre és legalább 10 GB szabad tárhelyre lesz szükséged. Legközelebb a **Velyndra 3D.exe** fájlt indítsd. A fehér ikonos segédfájlokat hagyd érintetlenül.
-4. Első indításkor mentsd el az egyedi, 32 karakteres Free kulcsodat és hozz létre helyi fiókot. Támogatást a [Discord-szerveren](https://discord.gg/EFBESg53Qg) kérhetsz. Ne tedd közzé a kicsomagolási kódot, a licencet vagy a jelszavadat.
-5. A teljes magyar használati útmutató a kicsomagolt mappában található. Az alkalmazás időnként internetkapcsolattal ellenőrzi a licenc állapotát. A helyi generálás nem használ fizetős AI API-t.
+## Letöltés és ellenőrzés
 
-A telepítő nincs Windows-kódtanúsítvánnyal aláírva. A telepítőt tartalmazó ZIP SHA-256 ellenőrzőösszege `3df62ff3d0af709e1c63ae83736b98f0780c4dc18502ab23ca7b091054a03157`.
+1. Nyisd meg az aktuális [Velyndra-3D-1.0-Private.zip](./Velyndra-3D-1.0-Private.zip) fájlt a **main** ágon, és kattints a **Download raw file** gombra. A privát tárolóhoz meghívás kell. A ZIP-nek nincs jelszava. Ha a **Code → Download ZIP** gombot használtad, először a külső GitHub-archívumot bontsd ki.
+2. A belső ZIP mappájában PowerShellből a `Get-FileHash -Algorithm SHA256 .\Velyndra-3D-1.0-Private.zip` paranccsal ellenőrizd a letöltést. Csak ha a kapott érték egyezik az alábbival, akkor folytasd.
+3. A Windows Intézőben válaszd **Az összes kibontása** lehetőséget. Új, üres, rövid elérési útvonalú mappát használj. A korábbi telepítésre ne másold rá. A ZIP-ben nincs EXE vagy DLL. A fehér ikonos segédfájlokat hagyd a helyükön.
 
-A fényképen takart részek becslések. Az eredmény nyomtatás előtt méret- és hálóellenőrzést igényel. A külső összetevők licencei a csomagban találhatók.
+**A belső ZIP SHA-256 értéke**
 
-DISCLAMER Ez egy teszt verzió! Rengeteg dolog nem müködhet benne, vagy problémát okozhat!
+`f78f563c6f3fcd2b8116d15df4935587f79b775d29b62b4e09e330841922368f`
+
+## Indítás
+
+1. A kibontott **Velyndra-3D** mappában futtasd egyszer az **install.bat** fájlt. Az ablakot hagyd nyitva. Az első telepítés internetkapcsolatot és legalább 10 GB szabad tárhelyet igényel. A program letölti az uv csomagkezelőt, a Python-környezetet, a csomagokat és a modelleket. A telepítő ellenőrzi az uv és a modellek SHA-256 értékét.
+2. A **start.bat** indítja a Studiót. Az első indításkor mentsd el az egyedi, 32 karakteres Free kulcsodat, majd hozz létre helyi fiókot. A licencállapot ellenőrzéséhez internet kell. A kulcsot és a jelszót tartsd titokban.
+3. A **stop.bat** állítja le a helyi kiszolgálót. A kibontott mappában részletes magyar útmutatót találsz. [Discord-támogatás](https://discord.gg/EFBESg53Qg)
+
+Privát tesztkiadás. A csomagodtól függően a Venus 1.0, 1.1, 1.2, 1.2 Pro és 1.2 Lab használható. A képfeldolgozás helyben fut. A fotón takart részek becslések. Nyomtatás előtt ellenőrizd a méretet és a hálót. A külső összetevők licencei a ZIP-ben találhatók.
